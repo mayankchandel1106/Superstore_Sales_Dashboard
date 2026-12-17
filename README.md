@@ -35,7 +35,7 @@ The city profit map shows negative-profit locations, as low as **−$25.7K**, in
 
 ## Dashboard Screenshot
 ![Dashboard](https://github.com/mayankchandel1106/Superstore_Sales_Dashboard/blob/main/Superstore_sales_dashboard_1.png)
-![Dashboard]()
+![Dashboard](https://github.com/mayankchandel1106/Superstore_Sales_Dashboard/blob/main/superstore_sales_dashboard.png)
 
 ## About Me
 **Mayank Singh Chandel**: Data Analyst | MIS Analyst, Delhi, India

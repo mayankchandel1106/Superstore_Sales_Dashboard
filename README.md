@@ -34,7 +34,7 @@ The city profit map shows negative-profit locations, as low as **−$25.7K**, in
 - **Skills**: translating raw sales data into clear, decision-ready insights
 
 ## Dashboard Screenshot
-![Dashboard]()
+![Dashboard](https://github.com/mayankchandel1106/Superstore_Sales_Dashboard/blob/main/Superstore_sales_dashboard_1.png)
 ![Dashboard]()
 
 ## About Me
